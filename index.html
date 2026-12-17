@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahilya Udyam Shakti 2027 — Attendee Poster Generator</title>
+  <meta name="description" content="Create your personalized 'I Am Attending' poster for Ahilya Udyam Shakti — Indore's Business & Lifestyle Expo 2027 (15–17 January 2027).">
+  <link rel="icon" type="image/jpeg" href="assets/event-banner.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700;800&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="#" aria-label="Ahilya Udyam Shakti 2027">
+        <img
+          src="assets/event-banner.jpg"
+          alt="अहिल्या उद्यम शक्ति — Indore's Business & Lifestyle Expo 2027"
+          class="brand-banner"
+        >
+      </a>
+      <div class="event-meta">
+        <div class="event-date">15–16–17 January 2027</div>
+        <div class="event-venue">Shri Gujarati Samaj School Ground, AB Road, Indore</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="page-intro">
+      <div class="intro-copy">
+        <span class="event-kicker">Official Attendee Poster</span>
+        <h1>Create your "I Am Attending" poster</h1>
+        <p class="subtitle">
+          Personalize your official badge for <strong>Ahilya Udyam Shakti — Indore's Business &amp; Lifestyle Expo 2027</strong> and share it with your network.
+        </p>
+      </div>
+      <ol class="journey-steps" aria-label="Steps to create your poster">
+        <li class="step-pill is-active" data-step="details"><span class="step-num">1</span> Enter Details</li>
+        <li class="step-pill" data-step="photo"><span class="step-num">2</span> Upload Photo</li>
+        <li class="step-pill" data-step="preview"><span class="step-num">3</span> Live Preview</li>
+        <li class="step-pill" data-step="download"><span class="step-num">4</span> Download</li>
+      </ol>
+    </div>
+
+    <div class="workspace">
+      <section class="editor-card" aria-label="Attendee details">
+        <form id="poster-form" novalidate>
+          <div class="form-group">
+            <label for="full-name">
+              Full Name <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="full-name"
+              name="fullName"
+              type="text"
+              maxlength="60"
+              autocomplete="name"
+              placeholder="e.g. Aarav Sharma"
+              required
+              aria-describedby="full-name-error"
+            >
+            <div class="field-meta">
+              <span id="full-name-error" class="field-error" role="alert"></span>
+              <span id="full-name-count" class="char-count">0 / 60</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="designation">
+              Designation <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="designation"
+              name="designation"
+              type="text"
+              maxlength="75"
+              autocomplete="organization-title"
+              placeholder="e.g. Founder &amp; CEO, Malwa Textiles"
+              required
+              aria-describedby="designation-error"
+            >
+            <div class="field-meta">
+              <span id="designation-error" class="field-error" role="alert"></span>
+              <span id="designation-count" class="char-count">0 / 75</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="city">
+              City <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              id="city"
+              name="city"
+              type="text"
+              maxlength="40"
+              autocomplete="address-level2"
+              placeholder="e.g. Indore, MP"
+              required
+              aria-describedby="city-error"
+            >
+            <div class="field-meta">
+              <span id="city-error" class="field-error" role="alert"></span>
+              <span id="city-count" class="char-count">0 / 40</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="photo-input">
+              Profile Photo <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <div id="upload-zone" class="upload-zone" tabindex="0" role="button" aria-label="Upload profile photo">
+              <input
+                id="photo-input"
+                name="photo"
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                class="sr-only"
+                aria-describedby="photo-error"
+              >
+              <div id="upload-empty" class="upload-empty">
+                <div class="upload-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="17 8 12 3 7 8"/>
+                    <line x1="12" y1="3" x2="12" y2="15"/>
+                  </svg>
+                </div>
+                <p class="upload-title">Click to upload or drag &amp; drop</p>
+                <p class="upload-hint">JPG, PNG, or WebP &middot; up to 10 MB</p>
+              </div>
+
+              <div id="upload-filled" class="upload-filled" hidden>
+                <img id="photo-thumb" src="" alt="Uploaded profile thumbnail" class="photo-thumb">
+                <div class="upload-file-info">
+                  <span id="photo-filename" class="photo-filename">portrait.jpg</span>
+                  <div class="upload-file-actions">
+                    <button type="button" id="change-photo-btn" class="text-btn">Change photo</button>
+                    <button type="button" id="remove-photo-btn" class="text-btn text-btn-danger">Remove</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span id="photo-error" class="field-error" role="alert"></span>
+
+            <div id="photo-tools" class="photo-tools" hidden>
+              <div class="tools-header">
+                <span class="tools-title">Adjust Photo Framing</span>
+                <button type="button" id="reset-framing-btn" class="text-btn">Reset</button>
+              </div>
+
+              <div class="sliders-grid">
+                <label class="slider-row" for="zoom-slider">
+                  <span>Zoom</span>
+                  <input id="zoom-slider" type="range" min="1" max="2.4" step="0.02" value="1">
+                  <span id="zoom-val" class="slider-val">1.0&times;</span>
+                </label>
+
+                <label class="slider-row" for="pan-x-slider">
+                  <span>Horizontal</span>
+                  <input id="pan-x-slider" type="range" min="-160" max="160" step="2" value="0">
+                  <span id="pan-x-val" class="slider-val">0</span>
+                </label>
+
+                <label class="slider-row" for="pan-y-slider">
+                  <span>Vertical</span>
+                  <input id="pan-y-slider" type="range" min="-160" max="160" step="2" value="0">
+                  <span id="pan-y-val" class="slider-val">0</span>
+                </label>
+              </div>
+
+              <div class="bg-tools-row">
+                <button type="button" id="bg-remove-btn" class="secondary-btn">
+                  <span class="btn-spinner" id="bg-spinner" hidden aria-hidden="true"></span>
+                  <span id="bg-remove-label">&#10022; Remove Background (AI)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group format-group">
+            <span class="format-label">Download Format</span>
+            <div class="format-toggle" role="radiogroup" aria-label="Image download format">
+              <label class="format-option">
+                <input type="radio" name="exportFormat" value="png" checked>
+                <span>PNG <small>(High Quality)</small></span>
+              </label>
+              <label class="format-option">
+                <input type="radio" name="exportFormat" value="jpg">
+                <span>JPG <small>(Social Ready)</small></span>
+              </label>
+            </div>
+          </div>
+
+          <div id="status-banner" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+          <div class="action-buttons">
+            <button type="submit" id="download-btn" class="primary-btn">
+              <span class="btn-spinner" id="download-spinner" hidden aria-hidden="true"></span>
+              <svg id="download-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span id="download-label">Download Poster</span>
+            </button>
+
+            <button type="button" id="share-btn" class="outline-btn" hidden>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/>
+                <circle cx="6" cy="12" r="3"/>
+                <circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span>Share</span>
+            </button>
+          </div>
+          <p class="privacy-note">Your photo is processed locally in your browser and never uploaded to any server.</p>
+        </form>
+      </section>
+
+      <section class="preview-panel" aria-label="Live poster preview">
+        <div class="preview-header">
+          <span class="preview-badge">
+            <span class="live-dot" aria-hidden="true"></span>
+            Live Preview
+          </span>
+          <span class="preview-dims">1152 &times; 2048 px &middot; 9:16 HD</span>
+        </div>
+
+        <div class="canvas-shell">
+          <div id="canvas-loader" class="canvas-loader">
+            <div class="loader-ring" aria-hidden="true"></div>
+            <span>Loading official event template&hellip;</span>
+          </div>
+          <canvas
+            id="poster-canvas"
+            width="1152"
+            height="2048"
+            aria-label="Personalized Ahilya Udyam Shakti 2027 attendee poster preview"
+          ></canvas>
+        </div>
+
+        <p id="drag-tip" class="preview-tip" hidden>
+          Tip: Drag directly on the portrait or use the sliders to adjust framing.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
